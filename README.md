@@ -17,7 +17,7 @@ This project analyzes Amazon sales data using Microsoft Excel to uncover busines
 
 ## 🏆 Top Performers
 
-![Top Performers](Top%20Performers.png)
+![Top Performers](Top_Performers.png)
 
 ---
 

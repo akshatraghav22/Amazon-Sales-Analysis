@@ -5,7 +5,27 @@
 This project analyzes Amazon sales data using Microsoft Excel to uncover business insights, sales trends, customer behavior, and product performance. The objective is to transform raw sales data into meaningful insights through data cleaning, analysis, and interactive dashboard creation.
 
 ---
+---
 
+# 📊 Dashboard Preview
+
+## Overall Dashboard
+
+![Dashboard](Dashboard_Screenshot.png)
+
+---
+
+## 🏆 Top Performers
+
+![Top Performers](Top%20Performers.png)
+
+---
+
+## 📍 Sales by State
+
+![Sales by State](sales_by_state.png)
+
+---
 ## Business Problem
 
 Amazon generates large volumes of sales transactions across multiple product categories and regions. The goal of this analysis is to identify:
